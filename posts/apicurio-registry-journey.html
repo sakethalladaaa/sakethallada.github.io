@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My First Serious Open-Source Engineering Journey — Saketh Solomon</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="site-header"><div class="wrap nav"><a class="brand" href="../index.html">Saketh Solomon<span>.</span></a><nav><a href="../index.html#about">about</a><a href="../index.html#work">work</a><a href="../index.html#projects">projects</a><a href="../index.html#writing">writing</a></nav></div></header>
+<main class="wrap article">
+<a class="back" href="../index.html#writing">← back to writing</a>
+<p class="eyebrow" style="margin-top:42px">SEPTEMBER 2026 · OPEN SOURCE</p>
+<h1>My First Serious Open-Source Engineering Journey</h1>
+<p class="intro">The point where “I can code” started becoming “I can work inside a real software project.”</p>
+<div class="article-body">
+<p>College projects taught me how to make something work. Contributing to a large open-source repository started teaching me a different skill: how to understand software that already exists.</p>
+
+<h2>Starting with a huge codebase</h2>
+<p>Apicurio Registry is not a small assignment repository. There are many modules, layers, tests, build profiles, CI workflows, and integrations. The first challenge was not writing code. It was building enough context to know where a change actually belongs.</p>
+<p>That meant reading issue discussions, following existing implementations, searching through the repository, running targeted Maven commands, and repeatedly checking assumptions against tests.</p>
+
+<h2>From issue to implementation</h2>
+<p>One of the most useful lessons was turning a GitHub issue into a concrete engineering scope. A good change is not just a code patch. It also needs the right tests, clean commits, a reasonable validation story, and enough documentation for someone else to understand what changed.</p>
+
+<div class="callout">The biggest mindset shift: a pull request is a communication artifact as much as it is a code change.</div>
+
+<h2>What I worked on</h2>
+<p>My recent work in Apicurio Registry has included performance-test harness improvements and changes around the Registry's extensibility and webhook-related work.</p>
+<ul>
+<li>Performance comparison tooling and replica-count-aware run comparability.</li>
+<li>Reusable validation and regression tests around new code paths.</li>
+<li>A re-augmentable Quarkus mutable-jar distribution and mutable Docker image work for custom artifact types.</li>
+<li>Webhook subscription and SQL schema work related to the CloudEvents webhook project.</li>
+</ul>
+
+<h2>What I learned that college rarely teaches</h2>
+<p><strong>Read before editing.</strong> A five-minute search can prevent a bad implementation.</p>
+<p><strong>Tests are part of the design.</strong> When the expected behavior is difficult to test, the requirement may not be clear enough yet.</p>
+<p><strong>CI is feedback.</strong> A passing local build is useful; a change that survives the repository's real checks is much more convincing.</p>
+<p><strong>Git history matters.</strong> Branch names, commit messages, DCO sign-off, and focused diffs all make collaboration easier.</p>
+
+<h2>What comes next</h2>
+<p>I want this blog to document more of these transitions: from student projects to production engineering, from isolated notebooks to reproducible systems, and from “following tutorials” to designing and debugging things independently.</p>
+<p>The goal is not to pretend I already know everything. The goal is to make the learning process visible.</p>
+</div>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span>© 2026 Saketh Solomon</span><span>Built in public.</span></div></footer>
+</body></html>

@@ -22,30 +22,39 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","name":"My old Samsung tablet thinks it’s 1971.","description":"How I turned a laggy Samsung Galaxy Tab A7 into a native Linux tablet for Python, terminal practice and 16 offline books.","author":{"@type":"Person","name":"Saketh Solomon Allada"},"url":"https://sakethalladaaa.github.io/sakethallada.github.io/blog/samsung-tab-a7-linux/","headline":"My old Samsung tablet thinks it’s 1971.","datePublished":"2026-12-13","wordCount":2281,"articleSection":"Linux"}</script>
   <link rel="icon" href="data:,">
   <link rel="preload" as="font" href="../../assets/fonts/newsreader-latin-wght-normal.woff2" type="font/woff2" crossorigin>
-  <script>try{const t=localStorage.getItem('reading-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
-  <link rel="stylesheet" href="../../assets/style.css">
-  <script defer src="../../assets/reading.js"></script>
+  <script>document.documentElement.classList.add('js');try{const t=localStorage.getItem('reading-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="../../assets/style.css?v=f9d531d905">
+  <script defer src="../../assets/reading.js?v=1f8579adb4"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="mast wrap">
+  <header class="mast">
+    <div class="wrap mast-inner">
     <a class="brand" href="../../">Saketh Solomon Allada<span>.</span></a>
     <nav aria-label="Primary">
       <a href="../../">Writing</a>
       <a href="../../#about">About</a>
-      <button id="theme" type="button" hidden>Dark mode</button>
+      <button id="theme" class="js-only" type="button" role="switch" aria-checked="false">
+        <span>Dark mode</span><span class="switch" aria-hidden="true"></span>
+      </button>
     </nav>
+    </div>
+    <progress class="progress js-only" aria-label="Reading progress" value="0" max="100"></progress>
   </header>
   <main class="wrap" id="main" tabindex="-1">
     <article>
       <header class="title">
         <div class="rubric"><span class="label">Project notes</span><span class="topic">Linux</span></div>
         <h1>My old Samsung tablet thinks it’s <em>1971.</em></h1>
-        <div class="byline"><span>By <a rel="author" href="../../#about">Saketh Solomon Allada</a></span><span class="meta"><time datetime="2026-12-13">13 December 2026</time><span aria-hidden="true">·</span><span>11 min read</span></span></div>
+        <div class="article-tools">
+          <div class="byline"><span>By <a rel="author" href="../../#about">Saketh Solomon Allada</a></span><span class="meta"><time datetime="2026-12-13">13 December 2026</time><span aria-hidden="true">·</span><span>11 min read</span></span></div>
+          <button type="button" class="copy js-only" data-copy=""><span>Copy article link</span></button>
+        </div>
+        <div id="copy-status" class="sr-only" role="status" aria-atomic="true"></div>
       </header>
       <div class="reading">
         <nav class="contents" aria-label="Table of contents">
-          <details open><summary class="label">On this page</summary><ol><li><a href="#a-good-screen-on-a-slow-tablet">A good screen on a slow tablet</a></li>
+          <details><summary class="label">On this page</summary><ol><li><a href="#a-good-screen-on-a-slow-tablet">A good screen on a slow tablet</a></li>
 <li><a href="#booting-straight-into-nura-linux">Booting straight into Nura Linux</a></li>
 <li><a href="#back-from-debian-in-44-pieces">Back from Debian in 44 pieces</a></li>
 <li><a href="#a-network-over-one-usb-cable">A network over one USB cable</a></li>
@@ -55,28 +64,32 @@
 <li><a href="#what-would-you-use-yours-for">What would you use yours for?</a></li>
 <li><a href="#references">References</a></li></ol></details>
         </nav>
-        <div class="prose"><p>My Samsung Galaxy Tab A7 remembers my time zone. It remembers how to set up a network over a USB cable. It even remembers which app I want to use to open a book.</p>
+        <div class="prose"><div class="story"><p>My Samsung Galaxy Tab A7 remembers my time zone. It remembers how to set up a network over a USB cable. It even remembers which app I want to use to open a book.</p>
 <p>Ask its hardware clock for the date after a restart, though, and we’re back in April 1971.</p>
 <p>I can correct the date from my MacBook. It lasts until the next restart. In the meantime, I’ve got 16 books I can read offline and a little Linux computer I can practise Python on. All on a tablet that used to struggle to open an app.</p>
-<h2 id="a-good-screen-on-a-slow-tablet" tabindex="-1">A good screen on a slow tablet</h2>
+<div class="section-heading level-2"><h2 id="a-good-screen-on-a-slow-tablet" tabindex="-1">A good screen on a slow tablet</h2><button type="button" class="copy js-only" data-copy="a-good-screen-on-a-slow-tablet" aria-label="Copy link to A good screen on a slow tablet"><span>Copy link</span></button></div>
+
 <p>On Android, apps took ages to open and the screen was slow to respond to taps. Memory use was high, plenty of things were running in the background, and sometimes the processor ran hot.</p>
 <p>One of the first things I checked was storage. Android still had about 19 GB free for my data. Meanwhile, in one short sample, the processor was busy almost 100% of the time. What was keeping it so busy? I never pinned down the exact cause, but clearing out a few files seemed unlikely to help.</p>
 <p>Mine was a <strong>Samsung Galaxy Tab A7 LTE</strong>, model <strong>SM-T505</strong>, known to developers as <code>gta4l</code>. It has 3 GB of RAM, the working memory apps share, and 32 GB of internal storage. I couldn’t do much about those numbers. I could do quite a bit with a 10.4-inch touchscreen.</p>
 <p>As a student, I wanted somewhere to keep my PDF books open while I worked on my laptop. I also wanted a Linux machine where I could try a small Python program, see what was using memory and learn how services start up. The tablet could be both, if I could get the software to cooperate.</p>
-<h2 id="booting-straight-into-nura-linux" tabindex="-1">Booting straight into Nura Linux</h2>
+<div class="section-heading level-2"><h2 id="booting-straight-into-nura-linux" tabindex="-1">Booting straight into Nura Linux</h2><button type="button" class="copy js-only" data-copy="booting-straight-into-nura-linux" aria-label="Copy link to Booting straight into Nura Linux"><span>Copy link</span></button></div>
+
 <p>I chose <strong>Nura Linux</strong>. If you’ve read older guides, you might recognise its former name, postmarketOS. It’s designed for mobile devices and built on Alpine Linux. My installation used GNOME, the desktop that gives me windows, a file manager and a way to launch apps by touch.</p>
 <p>Android already uses the Linux kernel, the core software that manages hardware and memory. I wanted control over which programs and services started up around it. My tablet now boots straight into Nura. I can turn it on and reach the GNOME login screen without starting Android or opening a terminal app to type commands in.</p>
 <p>Getting there meant replacing the Android startup software and the area used for my data. I checked my model, how the storage was divided up and what I’d need to get back to Samsung’s software. I used OrangeFox, a recovery environment that can run separately from the normal operating system. From there I could run a custom Nura GNOME installer built for the SM-T505.</p>
 <p>The first safety check that held me up made perfect sense. Recovery was still using the very area the installer needed to rewrite. Once I’d found and released those connections, a step called <em>unmounting</em>, the checks passed. I transferred the installer from my MacBook. After installation, I verified the startup image, the file that tells the tablet how to start Linux, and booted into GNOME.</p>
 <p>I can’t verify a public download for that exact installer. The <a href="https://wiki.nura.eco/wiki/Samsung_Galaxy_Tab_A7_(samsung-gta4l)">Nura page for the Galaxy Tab A7</a> lists a version that boots, but the project’s official software collection still doesn’t include the package for this tablet. There’s quite a gap between seeing your tablet’s name on a wiki and having a supported installation you can follow.</p>
-<h2 id="back-from-debian-in-44-pieces" tabindex="-1">Back from Debian in 44 pieces</h2>
+<div class="section-heading level-2"><h2 id="back-from-debian-in-44-pieces" tabindex="-1">Back from Debian in 44 pieces</h2><button type="button" class="copy js-only" data-copy="back-from-debian-in-44-pieces" aria-label="Copy link to Back from Debian in 44 pieces"><span>Copy link</span></button></div>
+
 <p>With Nura running, I tried Debian, another Linux distribution with a desktop setup more familiar to me. I kept two separate files inside Nura’s storage. Each acted as a disk with its own filesystem, the structure that keeps track of files and folders.</p>
 <p>The smaller file held a <em>headless</em> Debian system, meaning I could use it without a graphical desktop. The larger one held Debian with GNOME. Both booted.</p>
 <p>Later, the Debian desktop started reporting errors while reading or writing data. The errors pointed to the filesystem inside that file. I didn’t have evidence that the tablet’s physical storage was failing. I did have a desktop I couldn’t rely on, so I decided to go back to Nura.</p>
 <p>First, I copied the whole user data area to my MacBook in <strong>44 pieces</strong>. I verified each piece and put them back together. To check the result, I compared a SHA-256 checksum, a fingerprint calculated from the data, with the one from the tablet. They matched.</p>
 <p>I kept the startup images, the books and a separate copy of the Nura filesystem. On that copy I let a filesystem checker replay pending changes from a log called the journal. The follow-up check came back clean. Doing this on the Mac left the original data on the tablet untouched.</p>
 <p>Restoring the saved Nura startup image brought me back to the GNOME login screen. Both Debian images are still there, taking up about 8 GB between them. I’ve kept the recovery backups too. I’ve yet to test going all the way back to stock Samsung Android.</p>
-<h2 id="a-network-over-one-usb-cable" tabindex="-1">A network over one USB cable</h2>
+<div class="section-heading level-2"><h2 id="a-network-over-one-usb-cable" tabindex="-1">A network over one USB cable</h2><button type="button" class="copy js-only" data-copy="a-network-over-one-usb-cable" aria-label="Copy link to A network over one USB cable"><span>Copy link</span></button></div>
+
 <p>I wanted to type on the MacBook’s keyboard and run the commands on the tablet. SSH, short for Secure Shell, lets you sign in to another computer over an encrypted network connection. I wanted the USB cable to be that network.</p>
 <p>The Mac recognised a Samsung device when I plugged it in. What was missing was an Ethernet connection in macOS. Until that showed up, there was no point troubleshooting my SSH login.</p>
 <p>The tablet was telling the Mac how to exchange network traffic over USB using a protocol called RNDIS. I checked which alternatives the running kernel already understood. One was <strong>CDC-NCM</strong>, another way to carry network traffic over the same cable.</p>
@@ -84,7 +97,17 @@
 <p>I gave each end of the cable a private network address. Three small test messages went out and three replies came back. I checked that the SSH key fingerprint on the Mac matched the one on the tablet. Now I could sign in.</p>
 <p>There was one catch. I’d changed the running system, so a restart would undo my work. I wrote a small script for OpenRC, the software that starts services on this installation, to set up the connection at boot. Then I restarted the tablet and signed in again. The tablet now does its part automatically. I still sometimes have to set the address on the Mac.</p>
 <p>Wi-Fi worked independently too. I connected to a phone hotspot and verified that the tablet could look up an internet address by name and reach it.</p>
-<h2 id="firefox-zram-and-16-books" tabindex="-1">Firefox, ZRAM and 16 books</h2>
+<div class="notes">
+    <details class="explain">
+      <summary><span><strong>SSH</strong> Which computer runs the command?</span></summary>
+      <p>The tablet does. Secure Shell (SSH) carries what I type on the MacBook over an encrypted connection. The tablet runs the command and sends the result back to the Mac.</p>
+    </details>
+    <details class="explain">
+      <summary><span><strong>USB networking</strong> Why did changing the protocol help?</span></summary>
+      <p>The two ends of the cable need a common way to exchange network traffic. With RNDIS, my Mac saw a USB device. With CDC-NCM, it also saw an Ethernet connection I could use for SSH.</p>
+    </details>
+  </div><div class="section-heading level-2"><h2 id="firefox-zram-and-16-books" tabindex="-1">Firefox, ZRAM and 16 books</h2><button type="button" class="copy js-only" data-copy="firefox-zram-and-16-books" aria-label="Copy link to Firefox, ZRAM and 16 books"><span>Copy link</span></button></div>
+
 <p>Linux could use about 2.63 GiB of the tablet’s 3 GB of RAM. The units in my readings are slightly different from the ones on the box. A GiB is 1,024 MiB, or about 1.07 GB.</p>
 <p>At first, the system had no active <em>swap</em>, an area Linux can use to set aside chunks of memory called pages. Nura had a service for ZRAM, which compresses those pages and keeps them in the RAM you already have.</p>
 <p>The service expected a compression method called ZSTD. My kernel didn’t offer it. That mismatch was a likely reason the service wasn’t working. I chose LZ4, which the kernel did support, and enabled about <strong>2 GiB of ZRAM swap</strong>. It came back after a restart.</p>
@@ -99,14 +122,22 @@
 <p>There was just one problem with keeping Firefox closed. It was my default PDF reader.</p>
 <p>I’d copied my 16 books back over the USB network, checked the archive and unpacked it. Opening one of those books would start the very browser I’d just closed. GNOME Papers, a dedicated document reader, was already installed. I made it the default. I could open a book and turn pages by touch without starting Firefox.</p>
 <p>That one setting is the part of this project I’d recommend trying first. You can change how you open a book without changing how your tablet boots.</p>
-<h2 id="what-i-can-use-today" tabindex="-1">What I can use today</h2>
+<div class="notes">
+    <details class="explain">
+      <summary><span><strong>ZRAM</strong> Where do the compressed pages go?</span></summary>
+      <p>They stay in the tablet’s existing RAM. The swap size limits how much data ZRAM can accept before compression. The amount of memory it saves depends on how well that data compresses. The physical RAM stays the same.</p>
+    </details>
+  </div><div class="section-heading level-2"><h2 id="what-i-can-use-today" tabindex="-1">What I can use today</h2><button type="button" class="copy js-only" data-copy="what-i-can-use-today" aria-label="Copy link to What I can use today"><span>Copy link</span></button></div>
+
 <p>Python 3, a text editor and a terminal were already there. I added <code>make</code> to automate build steps, <code>gdb</code> to inspect programs while they run, <code>htop</code> to see what’s using resources and <code>curl</code> to send requests to web servers. I left Git and the full set of C and C++ build tools for later.</p>
 <p>There’s a wrinkle with keeping this setup up to date. Several Samsung-specific software packages installed on my tablet were missing from the software collections I could access. Alpine’s package manager, <code>apk</code>, let me preview what would change before I installed those four tools. I held off on a full system upgrade.</p>
-<h2 id="back-to-april-1971" tabindex="-1">Back to April 1971</h2>
+<div class="section-heading level-2"><h2 id="back-to-april-1971" tabindex="-1">Back to April 1971</h2><button type="button" class="copy js-only" data-copy="back-to-april-1971" aria-label="Copy link to Back to April 1971"><span>Copy link</span></button></div>
+
 <p>Here’s the part I haven’t figured out. The hardware clock is supposed to keep time while the device is off. I can correct the clock Linux uses while it’s running, but trying to write that time back to the hardware gave me a “Permission denied” error. The time zone survived a restart. The date didn’t.</p>
 <p>I tried Chrony, a program that can set the clock using time servers. It reached some servers, but I never confirmed a successful correction. I still don’t know what blocked the write.</p>
 <p>The tablet has passed short checks for reading, networking and restarting. I took the battery readings while the tablet was plugged into my MacBook. I still need to measure how long it lasts unplugged and how reliably it works over weeks of use.</p>
-<h2 id="what-would-you-use-yours-for" tabindex="-1">What would you use yours for?</h2>
+<div class="section-heading level-2"><h2 id="what-would-you-use-yours-for" tabindex="-1">What would you use yours for?</h2><button type="button" class="copy js-only" data-copy="what-would-you-use-yours-for" aria-label="Copy link to What would you use yours for?"><span>Copy link</span></button></div>
+
 <p>If you’ve got an old phone, tablet or laptop, pick a job you could try before dinner. Here are four I’d start with.</p>
 <ul>
 <li><strong>Offline study.</strong> Copy one chapter onto the device, turn off Wi-Fi and find a particular page. Try zooming into a diagram. If that works comfortably, you’ve already got a reader.</li>
@@ -114,14 +145,25 @@
 <li><strong>Remote access.</strong> If you have a computer you’re allowed to log in to, try an SSH client on the old device. This reverses my setup. You type on the tablet while the other computer runs the program.</li>
 <li><strong>Light development and system administration.</strong> Start a small script and watch it appear in a process viewer. Close it and see what changes. That’s the same sort of investigation that led me to Firefox.</li>
 </ul>
-<h3 id="how-much-do-you-need-to-change" tabindex="-1">How much do you need to change?</h3>
+<aside class="guide js-only" aria-labelledby="guide-title">
+    <p class="label">Choose a starting point</p>
+    <p id="guide-title">What could I use my old device for?</p>
+    <div class="choices" role="group" aria-labelledby="guide-title">
+      <button type="button" aria-pressed="true" aria-controls="suggestion">Reading and study</button><button type="button" aria-pressed="false" aria-controls="suggestion">Learning Python and terminal commands</button><button type="button" aria-pressed="false" aria-controls="suggestion">Exploring native Linux</button>
+    </div>
+    <div id="suggestion" role="status" aria-atomic="true">
+      <span>Start with the reader you already have. Save a chapter, switch off Wi-Fi and try finding a page and zooming in on a diagram. If it works well, set that reader as your default.</span><span aria-hidden="true">Try a terminal such as Termux on Android. Open a folder and use Python to count its PDFs. Compare your result with the file manager. Android still runs the device.</span><span aria-hidden="true">Check your exact model and codename against the project’s support list. Confirm which features work, verify your backups and find a way to restore the original system before attempting an installation.</span>
+    </div>
+  </aside><div class="section-heading level-3"><h3 id="how-much-do-you-need-to-change" tabindex="-1">How much do you need to change?</h3><button type="button" class="copy js-only" data-copy="how-much-do-you-need-to-change" aria-label="Copy link to How much do you need to change?"><span>Copy link</span></button></div>
+
 <p><strong>Keep the existing system</strong> if a reader, editor or remote login app gets the job done. You can test the screen, keyboard and battery with the work you actually plan to do.</p>
 <p><strong>Try a terminal inside Android</strong> if your goal is to learn commands. <a href="https://termux.dev/en/">Termux</a> gives you a Linux environment with access to tools such as Python and SSH. Android still starts up and manages the device. Installing Termux won’t automatically fix lag across the rest of the system.</p>
 <p><strong>Consider native Linux</strong> if you want to work on the operating system itself and your exact hardware has a documented, supported route. Look up the full model number in Settings or on the label. Match the variant and codename, then check what works on that particular build. A device that boots but can’t reliably wake up could make a very frustrating reader.</p>
 <p>Before changing anything that could erase storage, copy your files elsewhere, export notes that live inside apps and open the copies on another machine. Unlocking the bootloader, the software that starts the operating system, can wipe the device. Check what your model requires. Find the correct original system software and a documented way to restore it if the device won’t start. If you can’t establish that route, stick with one of the first two options.</p>
 <p>For my Tab A7, I’d still choose native Linux. Figuring out why my Mac could see a USB device but couldn’t find a network was exactly the kind of practice I wanted. If all I’d wanted was a place to read, I’d have started with the PDF app.</p>
 <p>I can now leave a book open on the tablet and use my laptop for the exercise on the page. I’ll keep track of the due date on the laptop.</p>
-<h2 id="references" tabindex="-1">References</h2>
+<div class="section-heading level-2"><h2 id="references" tabindex="-1">References</h2><button type="button" class="copy js-only" data-copy="references" aria-label="Copy link to References"><span>Copy link</span></button></div>
+
 <ul>
 <li>Nura’s <a href="https://nura.eco/faq/">Alpine Linux background</a>, <a href="https://wiki.nura.eco/wiki/Devices">device support list</a> and <a href="https://wiki.nura.eco/wiki/Samsung_Galaxy_Tab_A7_(samsung-gta4l)">Galaxy Tab A7 status</a>.</li>
 <li><a href="https://docs.alpinelinux.org/user-handbook/0.1a/Working/apk.html">Alpine’s guide to managing packages</a> and <a href="https://apps.gnome.org/Papers/">GNOME’s document reader</a>.</li>
@@ -129,7 +171,7 @@
 <li><a href="https://termux.dev/en/">Termux for Android</a> and the <a href="https://man.openbsd.org/ssh">OpenSSH remote login manual</a>.</li>
 <li><a href="https://www.samsung.com/us/support/answer/ANS10002780/">Samsung’s data backup guide</a> and <a href="https://source.android.com/docs/core/architecture/bootloader/locking_unlocking">Android’s explanation of bootloader unlocking and data loss</a>.</li>
 </ul>
-
+</div>
           <p class="end"><a href="../../">All writing</a></p>
         </div>
       </div>

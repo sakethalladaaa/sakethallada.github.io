@@ -21,19 +21,24 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","name":"Saketh Solomon Allada – Engineering Notes","description":"A student’s notes on Linux, hardware and practical projects for the devices you already own.","author":{"@type":"Person","name":"Saketh Solomon Allada"},"url":"https://sakethalladaaa.github.io/sakethallada.github.io/"}</script>
   <link rel="icon" href="data:,">
   <link rel="preload" as="font" href="./assets/fonts/newsreader-latin-wght-normal.woff2" type="font/woff2" crossorigin>
-  <script>try{const t=localStorage.getItem('reading-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
-  <link rel="stylesheet" href="./assets/style.css">
-  <script defer src="./assets/reading.js"></script>
+  <script>document.documentElement.classList.add('js');try{const t=localStorage.getItem('reading-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch{}</script>
+  <link rel="stylesheet" href="./assets/style.css?v=f9d531d905">
+  <script defer src="./assets/reading.js?v=1f8579adb4"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="mast wrap">
+  <header class="mast">
+    <div class="wrap mast-inner">
     <a class="brand" href="./">Saketh Solomon Allada<span>.</span></a>
     <nav aria-label="Primary">
       <a href="./" aria-current="page">Writing</a>
       <a href="./#about">About</a>
-      <button id="theme" type="button" hidden>Dark mode</button>
+      <button id="theme" class="js-only" type="button" role="switch" aria-checked="false">
+        <span>Dark mode</span><span class="switch" aria-hidden="true"></span>
+      </button>
     </nav>
+    </div>
+
   </header>
   <main class="wrap" id="main" tabindex="-1">
     <article class="lead">
@@ -41,6 +46,10 @@
       <h1><a href="blog/samsung-tab-a7-linux/">My old Samsung tablet thinks it’s <em>1971.</em></a></h1>
       <p class="intro">How I turned a laggy Samsung Galaxy Tab A7 into a native Linux tablet for Python, terminal practice and 16 offline books.</p>
       <div class="actions"><a class="read" href="blog/samsung-tab-a7-linux/">Read the article</a><span class="meta"><time datetime="2026-12-13">13 December 2026</time><span aria-hidden="true">·</span><span>11 min read</span></span></div>
+      <div class="facts">
+    <p class="label">Project facts</p>
+    <dl><div><dt>Model</dt><dd>SM-T505</dd></div><div><dt>System</dt><dd>Nura Linux</dd></div><div><dt>Desktop</dt><dd>GNOME</dd></div><div><dt>Physical RAM</dt><dd>3 GB</dd></div></dl>
+  </div>
     </article>
 
     <section class="strip" id="about" tabindex="-1">

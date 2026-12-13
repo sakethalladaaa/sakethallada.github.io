@@ -1,0 +1,210 @@
+{
+  "health": [
+    {
+      "heading": "What a walk home cannot tell us",
+      "paragraphs": [
+        {
+          "text": "A woman can feel safe on her street and face violence at home. The World Health Organization estimates that in 2023, 30.4% of women worldwide aged 15 and older had experienced physical or sexual violence by a current or former male partner, sexual violence by someone else, or both, since age 15. The 95% uncertainty interval runs from 28.0% to 33.7%.",
+          "refs": [
+            "h-estimate"
+          ]
+        },
+        {
+          "text": "WHO published that estimate in 2025, drawing on studies conducted from 2000 to 2023. The definition leaves out economic control and psychological abuse on their own. Stigma and fear of consequences can also keep women from disclosing violence, even in a survey.",
+          "refs": [
+            "h-estimate",
+            "h-bank"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Following women over time",
+      "paragraphs": [
+        {
+          "text": "Partner violence can disrupt sleep and leave lasting effects on mental health. To understand how mental health changes, researchers follow the same people over time. In a 2013 review, women who experienced physical or sexual partner violence had nearly twice the odds of later developing depressive symptoms or depression as women who did not report such violence.",
+          "refs": [
+            "h-who",
+            "h-follow"
+          ]
+        },
+        {
+          "text": "A 2025 review found a similar association when researchers included psychological abuse alongside physical and sexual violence. Results varied widely, and most studies came from high-income countries. Some researchers used symptom questionnaires, while others assessed a disorder. A high symptom score alone cannot establish a clinical diagnosis. Nor can these studies isolate every factor that might affect both exposure to violence and mental health.",
+          "refs": [
+            "h-new",
+            "h-follow"
+          ]
+        }
+      ],
+      "intervals": [
+        {
+          "year": 2013,
+          "estimate": 1.97,
+          "low": 1.56,
+          "high": 2.48,
+          "source": "h-follow"
+        },
+        {
+          "year": 2025,
+          "estimate": 1.92,
+          "low": 1.28,
+          "high": 2.86,
+          "source": "h-new"
+        }
+      ]
+    },
+    {
+      "heading": "At work and online",
+      "paragraphs": [
+        {
+          "text": "A survey published in 2022 asked about unwanted sexual comments, messages and contact at work. Across 118 countries and territories where interviewers asked the question in 2021, an estimated 8.2% of employed women aged 15 and older reported sexual violence or harassment at some point in their working lives. The estimate excludes women who were no longer employed when interviewed.",
+          "refs": [
+            "h-work"
+          ]
+        },
+        {
+          "text": "A phone can carry harassment beyond the workplace. In 2026, UN Women described how someone can use location apps to track a woman’s movements. Some women respond to abuse by leaving online spaces. A count of complaints misses those who withdraw without reporting.",
+          "refs": [
+            "h-digital"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who can reach care?",
+      "paragraphs": [
+        {
+          "text": "In WHO’s 2024 Mental Health Atlas, published in 2025, reporting low-income countries had a median of 1.1 specialist mental health workers treating adults per 100,000 people. In high-income countries the median was 67.2. Those national figures tell us little about whether a woman outside a city can afford a visit or speak to a clinician in private.",
+          "refs": [
+            "h-atlas"
+          ]
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "iso": "DNK",
+      "heading": "Who knows about free legal aid?",
+      "paragraphs": [
+        {
+          "text": "In Denmark, the EU’s violence survey asked women aged 18–74 in private households about their relationships. Among those who had ever had a partner, 45% reported experiencing psychological, physical or sexual violence by a partner at some point in their lives. The definition included threats of physical violence. The survey ran from October to December 2021.",
+          "refs": [
+            "dk-eu",
+            "dk-method"
+          ]
+        },
+        {
+          "text": "A separate question revealed a gap in knowledge. Among women who had experienced violence, 72% knew of support services such as helplines or shelters. Just 31% knew about free legal aid for people who had experienced sexual abuse. Those answers leave a practical question for the services women already know about. Can someone who calls a helpline also find out how to get legal advice?",
+          "refs": [
+            "dk-profile",
+            "dk-method"
+          ]
+        }
+      ]
+    },
+    {
+      "iso": "SGP",
+      "heading": "When a request for help starts elsewhere",
+      "paragraphs": [
+        {
+          "text": "Some people first came to Singapore’s Family Service Centres for help with money or parenting. Concerns about abuse surfaced later, as staff worked with them. Together with specialist protection centres, these agencies handled 2,136 new cases of spousal abuse in 2024, up from 2,008 in 2023.",
+          "refs": [
+            "sg-trends"
+          ]
+        },
+        {
+          "text": "The totals include men and women. They miss people who sought protection only through the courts. Referrals from police and emergency responders also rose, so the caseload alone cannot establish whether abuse became more common.",
+          "refs": [
+            "sg-trends"
+          ]
+        },
+        {
+          "text": "In January 2025, Singapore gave its domestic violence response team power to issue emergency orders on the spot in cases of imminent danger. An order can prohibit contact or exclude the person causing harm from the home while a survivor applies for court protection.",
+          "refs": [
+            "sg-orders"
+          ]
+        }
+      ]
+    },
+    {
+      "iso": "IND",
+      "heading": "The freedom to make an ordinary trip",
+      "paragraphs": [
+        {
+          "text": "India’s 2019–21 National Family Health Survey asked women aged 15–49 whether they were usually allowed to go alone to the market, to a health facility and outside their village or community. Across India, 42.3% said yes to all three. The share was 48.6% in urban areas and 39.2% in rural areas. The question measured permission. It left open how safe the journey felt.",
+          "refs": [
+            "in-nfhs"
+          ]
+        },
+        {
+          "text": "A separate part of the survey required privacy. Interviewers randomly selected one eligible woman per participating household and skipped the questions if they could not secure privacy after repeated attempts. Among ever-married women aged 18–49, 31.9% reported ever experiencing emotional, physical or sexual violence by their current or most recent husband. The two estimates concern different groups and cannot establish why anyone’s movements were restricted.",
+          "refs": [
+            "in-nfhs"
+          ]
+        }
+      ]
+    },
+    {
+      "iso": "AFG",
+      "heading": "Who can reach a counsellor?",
+      "paragraphs": [
+        {
+          "text": "In 2024, hospital counselling centres in 31 Afghan provinces offered women and girls free, confidential support and referrals, according to UNFPA. In remote districts of Herat, teams also helped women and girls in communities affected by the 2023 earthquake develop ways to cope with stress.",
+          "refs": [
+            "af-care"
+          ]
+        },
+        {
+          "text": "Getting to a hospital could itself require another person. In door-to-door interviews in February and March 2025, 80% of rural women surveyed by UN Women said they could not reach a health facility without a mahram, a male chaperone. UN Women documented how Taliban restrictions on movement extended into daily decisions about travel.",
+          "refs": [
+            "af-alert"
+          ]
+        },
+        {
+          "text": "The survey asked about reaching a health facility of any kind. Neither source tells us how many women who wanted counselling could travel to a centre and speak to someone privately.",
+          "refs": [
+            "af-alert",
+            "af-care"
+          ]
+        }
+      ]
+    }
+  ],
+  "solutions": [
+    {
+      "heading": "Changing how couples share power",
+      "paragraphs": [
+        {
+          "text": "In rural Rwanda, the Indashyikirwa programme helped couples examine power and practise resolving disagreements over money without violence. A trial between 2015 and 2018 randomly assigned areas to receive the programme or continue with savings groups alone. At the two-year follow-up, women in the programme were less likely to report repeated or multiple forms of physical or sexual partner violence in the previous year. The 2020 findings concern volunteers connected to savings groups.",
+          "refs": [
+            "h-rwanda"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Making room for a private conversation",
+      "paragraphs": [
+        {
+          "text": "WHO advises health workers to listen in private, ask what support a woman wants and help her connect with services. A 2020 Cochrane review found that psychological therapies probably eased depression six to twelve months after therapy. Whether they reduced further exposure to abuse remained uncertain. Services should address both needs.",
+          "refs": [
+            "h-listen",
+            "h-therapy"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Giving people a way to seek redress",
+      "paragraphs": [
+        {
+          "text": "In 2021, UNFPA urged technology companies to design complaint systems with women who use them. It also recommended training justice officials to preserve digital evidence and avoid causing further distress during proceedings. One practical test for agencies is whether a woman who reports harassment can find out what happened to her complaint.",
+          "refs": [
+            "h-justice"
+          ]
+        }
+      ]
+    }
+  ]
+}

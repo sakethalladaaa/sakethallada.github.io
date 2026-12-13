@@ -1,0 +1,50 @@
+{
+  "news": [
+    {
+      "date": "2026-12-08",
+      "headline": "UNFPA seeks $1 billion for care in crises",
+      "summary": "UNFPA asked donors for $1 billion for its 2027 humanitarian response, including emergency obstetric care, safe spaces and specialist support for survivors of violence. The figure covers the whole appeal. The amount raised will depend on donor contributions.",
+      "source": "week-unfpa",
+      "corroboration": "week-unnews",
+      "place": "Global",
+      "category": "Funding appeal"
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "Prosecutors turn to digital evidence of abuse",
+      "summary": "The Guardian reported plans to train prosecutors to recognise how abusers use technology to stalk or control women and girls. The Crown Prosecution Service published its plan the next day, including guidance on how police and prosecutors should use digital evidence.",
+      "source": "week-guardian",
+      "corroboration": "week-cps",
+      "place": "England and Wales",
+      "category": "Justice"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "A campaign puts a name to coercive control",
+      "summary": "Australia’s Northern Territory launched a campaign about patterns of abuse that can erode a partner’s freedom, including control over money. ABC News reported that opposition members wanted the material to reach people in Indigenous languages.",
+      "source": "week-abc",
+      "corroboration": "week-territory",
+      "place": "Australia",
+      "category": "Prevention"
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "Albania links digital protection and counselling",
+      "summary": "A UN review highlighted a law Albania adopted in January on violence against women. It provides for orders to remove harmful online content and for free psychological counselling. The law takes effect in stages. The review leaves open how quickly people can obtain either service.",
+      "source": "week-unsdg",
+      "corroboration": "week-alb",
+      "place": "Albania",
+      "category": "Policy review"
+    },
+    {
+      "date": "2026-12-11",
+      "headline": "Afghan women’s access to work and education reaches the Security Council",
+      "summary": "Khaama Press reported on the December 10 briefing about Taliban restrictions on education, employment and movement. UN envoy Rabab Fatima also described how Afghan women she met continued working to support their families.",
+      "source": "week-khaama",
+      "corroboration": "week-afghan",
+      "place": "Afghanistan",
+      "category": "UN briefing"
+    }
+  ],
+  "searchNote": "We use the date of first publication. Each report links to a supporting record. When both sources describe one announcement, they establish what was promised. Evidence about its effects may come later."
+}

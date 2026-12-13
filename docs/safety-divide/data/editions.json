@@ -1,0 +1,21 @@
+[
+  {
+    "number": 1,
+    "date": "2026-12-14",
+    "from": "2026-12-07",
+    "through": "2026-12-13",
+    "status": "published",
+    "author": "Saketh Solomon Allada",
+    "title": "Where in the World Can Women Truly Feel Safe?",
+    "lines": [
+      "Where in the World",
+      "Can Women Truly",
+      "Feel Safe?"
+    ],
+    "description": "An investigation across 181 countries and economies into women’s safety, mental health and the freedom to move through the world.",
+    "newsFile": "news.json",
+    "articleFile": "article.json",
+    "index": "2025/26",
+    "corrections": []
+  }
+]

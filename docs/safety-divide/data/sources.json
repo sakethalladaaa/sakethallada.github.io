@@ -1,0 +1,315 @@
+[
+  {
+    "id": "wps",
+    "title": "Women, Peace and Security Index",
+    "publisher": "Georgetown Institute for Women, Peace and Security (GIWPS) and PRIO",
+    "date": "2025/26 edition",
+    "url": "https://giwps.georgetown.edu/the-index/",
+    "note": "Scope, coverage and links to all downloads. The edition dates refer to the index, not to fieldwork."
+  },
+  {
+    "id": "wps-data",
+    "title": "2025 WPS Index Table 1 · country workbook (XLSX)",
+    "publisher": "GIWPS and Peace Research Institute Oslo",
+    "date": "2025/26 edition",
+    "url": "https://giwps.georgetown.edu/wp-content/uploads/2025/10/WPS-Index-2025-Data.xlsx",
+    "note": "TABLE 1, ranked rows 8–192. Columns A, B, C, E and G give rank, name, code, score and group. S covers law, U justice, AA partner violence, AC walking alone, AG conflict. Adjacent columns give footnote flags. Notes and sources are in rows 239–306."
+  },
+  {
+    "id": "wps-report",
+    "title": "Women, Peace and Security Index 2025/26 (PDF)",
+    "publisher": "GIWPS and PRIO",
+    "date": "2025",
+    "url": "https://giwps.georgetown.edu/wp-content/uploads/2025/10/WPS-Index-2025-Report.pdf",
+    "note": "Statistical table 1, pp. 60–68, and appendix 1, especially table A1.4. Printed report footnote letters differ from those in the workbook."
+  },
+  {
+    "id": "wps-method",
+    "title": "WPS Index Methodology",
+    "publisher": "GIWPS",
+    "date": "2025/26 edition",
+    "url": "https://giwps.georgetown.edu/wps-index-methodology/",
+    "note": "Three dimensions, data lags, rankings and comparability between editions."
+  },
+  {
+    "id": "wps-security",
+    "title": "Security indicators",
+    "publisher": "GIWPS",
+    "date": "2025/26 edition",
+    "url": "https://giwps.georgetown.edu/the-index/dimension/security/",
+    "note": "Gallup World Poll, UN SDG Indicators database and PRIO. The workbook’s country notes identify exceptions to the survey window on this page."
+  },
+  {
+    "id": "wps-justice",
+    "title": "Justice indicators",
+    "publisher": "GIWPS",
+    "date": "2025/26 edition",
+    "url": "https://giwps.georgetown.edu/the-index/dimension/justice/",
+    "note": "World Bank, Women, Business and the Law (2023) and Varieties of Democracy, v15 (2024 reference year)."
+  },
+  {
+    "id": "gallup",
+    "title": "Gallup Worldwide Research Methodology (PDF)",
+    "publisher": "Gallup",
+    "date": "2025",
+    "url": "https://news.gallup.com/file/poll/165404/Gallup_World_Poll_Methodology10022025.pdf",
+    "note": "Sampling and data collection, p. 7. Household sampling, age threshold, coverage gaps, interviewing and weighting."
+  },
+  {
+    "id": "release",
+    "title": "New Report Raises Alarm on Lack of Progress Globally for Women’s Rights and Wellbeing",
+    "publisher": "GIWPS",
+    "date": "2025-10-27",
+    "url": "https://giwps.georgetown.edu/2025/10/27/new-report-raises-alarm-on-lack-of-progress-globally-for-womens-rights-and-wellbeing/",
+    "note": "Official launch date and producers of the index."
+  },
+  {
+    "id": "atlas",
+    "title": "World Atlas · countries-50m",
+    "publisher": "Natural Earth via world-atlas",
+    "date": "v2.0.2",
+    "url": "https://github.com/topojson/world-atlas",
+    "note": "Natural Earth 1:50 million boundaries (v4.1.0), simplified and projected with Equal Earth. Boundaries illustrate data coverage and imply no position on disputed territories."
+  },
+  {
+    "id": "week-unfpa",
+    "title": "UNFPA launches US$1 billion humanitarian appeal for 2027 as compounding crises intensify needs of women and girls",
+    "publisher": "UNFPA",
+    "date": "2026-12-08",
+    "url": "https://www.unfpa.org/press/unfpa-launches-us1-billion-humanitarian-appeal-2027-compounding-crises-intensify-needs-women",
+    "note": "The appeal covers emergency reproductive health care as well as support for survivors. The amount is a funding request for 2027."
+  },
+  {
+    "id": "week-unnews",
+    "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+    "publisher": "UN News via Global Issues",
+    "date": "2026-12-08",
+    "url": "https://www.globalissues.org/news/2026/12/08/44797",
+    "note": "Contemporaneous account of the appeal and the role of safe spaces. UN News and UNFPA both draw on the same appeal."
+  },
+  {
+    "id": "week-guardian",
+    "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
+    "publisher": "The Guardian",
+    "date": "2026-12-09",
+    "url": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+    "note": "Interview and reporting on proposed changes to prosecution practice. The article appeared a day before the dated plan."
+  },
+  {
+    "id": "week-cps",
+    "title": "CPS Technology-Facilitated Violence Against Women and Girls Action Plan 2030",
+    "publisher": "Crown Prosecution Service",
+    "date": "2026-12-10",
+    "url": "https://www.cps.gov.uk/publication/cps-technology-facilitated-violence-against-women-and-girls-action-plan-2030",
+    "note": "Sections 1 and 3 set out proposed prosecutor training and guidance on digital evidence."
+  },
+  {
+    "id": "week-abc",
+    "title": "NT minister Robyn Cahill opens up about personal experience at launch of coercive control campaign",
+    "publisher": "ABC News Australia",
+    "date": "2026-12-10",
+    "url": "https://www.abc.net.au/news/2026-12-10/nt-coercive-control-campaign-standalone-dv-offence/107484370",
+    "note": "Reporting from the launch in Darwin, including questions about language access and legislation."
+  },
+  {
+    "id": "week-territory",
+    "title": "Coercive control is abuse: New NT Government campaign calls out the warning signs",
+    "publisher": "Northern Territory Government",
+    "date": "2026-12-10",
+    "url": "https://territorystories.nt.gov.au/10070/1057603/0/3",
+    "note": "Ministerial release preserved by Library & Archives NT. The campaign launch establishes no change in criminal law."
+  },
+  {
+    "id": "week-unsdg",
+    "title": "Awareness, Prevention and Response: How the UN is Supporting the Fight Against Gender-based Violence",
+    "publisher": "UN Sustainable Development Group",
+    "date": "2026-12-10",
+    "url": "https://undco-p-unsdg-webapp.azurewebsites.net/latest/stories/awareness-prevention-and-response-how-un-supporting-fight-against-gender-based",
+    "note": "The section on prevention revisits legislation adopted in January. The UN-hosted mirror carries the same dated story as the main UNSDG site.",
+    "canonical": "https://unsdg.un.org/latest/stories/awareness-prevention-and-response-how-un-supporting-fight-against-gender-based"
+  },
+  {
+    "id": "week-alb",
+    "title": "Law No. 11/2026 on the prevention of and protection from violence against women and domestic violence",
+    "publisher": "Albania · Official Publications Centre",
+    "date": "2026-02-12",
+    "url": "https://qbz.gov.al/pdf/ae7ddd5e2f72338a50e897c4e54fc18152f7cc6aff0fc63286948feb20879fb9.pdf",
+    "note": "Official Gazette no. 34, in Albanian. Adopted 28 January 2026, published 12 February. See articles 16, 20 and 23 for counselling and digital content removal, and article 60 for phased commencement."
+  },
+  {
+    "id": "week-khaama",
+    "title": "UNAMA Chief Says Afghan Women’s Rights Continue to Face Systematic Violations",
+    "publisher": "Khaama Press",
+    "date": "2026-12-11",
+    "url": "https://www.khaama.com/unama-chief-says-afghan-womens-rights-continue-to-face-systematic-violations/",
+    "note": "Fidel Rahmati reported on the previous day’s Security Council briefing, including women’s continued work to support their families."
+  },
+  {
+    "id": "week-afghan",
+    "title": "Afghanistan’s Statement at the UN Security Council on the Situation in Afghanistan",
+    "publisher": "Permanent Mission of Afghanistan to the UN",
+    "date": "2026-12-10",
+    "url": "https://afghanmission-un.org/afghanistan-statement-un-security-council-10-december-2026/",
+    "note": "The mission’s statement confirms the meeting, briefers and concerns about barriers to education, employment and public life. It is a diplomatic statement."
+  },
+  {
+    "id": "h-estimate",
+    "title": "Violence against women prevalence estimates, 2023",
+    "publisher": "World Health Organization",
+    "date": "2025-11-19",
+    "url": "https://www.who.int/publications/i/item/9789240116962",
+    "note": "Box 4.4, p. 45, gives 30.4% for ages 15 and older and 31.6% for ages 15–49. The full report distinguishes these groups more clearly than the fact sheet. Box 4.1 explains the 95% uncertainty intervals. Data from 2000–2023, published by November 2024."
+  },
+  {
+    "id": "h-bank",
+    "title": "Violence against women and girls – What the latest data tell us",
+    "publisher": "World Bank Gender Data Portal",
+    "date": "2026-11-08",
+    "url": "https://genderdata.worldbank.org/en/data-stories/violence-against-women-and-girls",
+    "note": "Bonfert, Wadhwa and Singla discuss barriers to disclosure and consequences for health and work. Their account draws on the WHO estimates, so it provides context rather than an independent prevalence survey."
+  },
+  {
+    "id": "h-who",
+    "title": "Violence against women",
+    "publisher": "World Health Organization",
+    "date": "2026-06-18",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/violence-against-women",
+    "note": "See “Health consequences” for injury, sleep and mental health outcomes and “Role of the health sector” for referrals. We use the original prevalence report for age-specific figures."
+  },
+  {
+    "id": "h-follow",
+    "title": "Intimate Partner Violence and Incident Depressive Symptoms and Suicide Attempts: A Systematic Review of Longitudinal Studies",
+    "publisher": "PLOS Medicine",
+    "date": "2013-05-07",
+    "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001439",
+    "note": "Devries and colleagues, Figure 2 and study limitations. The six estimates for incident depressive symptoms or disorder in women give a pooled odds ratio of 1.97 with a 95% confidence interval of 1.56–2.48. The wider review included adolescent and adult participants."
+  },
+  {
+    "id": "h-new",
+    "title": "Intimate Partner Violence and Subsequent Depression in Women: A Systematic Review and Meta-Analysis of Longitudinal Studies",
+    "publisher": "Brain and Behavior",
+    "date": "2025-01-19",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11744043/",
+    "note": "Watson and Bitsika, Table 1 and Figure 2. The August 2024 search covered English-language studies published after 2013. Ten of eleven studies were from high-income countries. The pooled odds ratio was 1.92 with a 95% confidence interval of 1.28–2.86 and substantial variation across estimates."
+  },
+  {
+    "id": "h-work",
+    "title": "Experiences of violence and harassment at work: A global first survey",
+    "publisher": "International Labour Organization, Lloyd’s Register Foundation and Gallup",
+    "date": "2022-12-02",
+    "url": "https://www.ilo.org/publications/major-publications/experiences-violence-and-harassment-work-global-first-survey",
+    "note": "Introduction and section 1.4, pp. 22–24, especially Figure 1.7 and note 15. Of the 121 countries and territories surveyed in 2021, 118 fielded the sexual violence and harassment question. Five used modified wording. Estimates are weighted by employed population."
+  },
+  {
+    "id": "h-digital",
+    "title": "FAQs: Digital abuse, trolling, stalking, and other forms of technology-facilitated violence against women and girls",
+    "publisher": "UN Women",
+    "date": "2026-11-23",
+    "url": "https://www.unwomen.org/en/articles/faqs/digital-abuse-trolling-stalking-and-other-forms-of-technology-facilitated-violence-against-women",
+    "note": "See the sections on reporting digital abuse and common forms of abuse. Regional studies use different populations and time periods. We draw no single global rate from them."
+  },
+  {
+    "id": "h-atlas",
+    "title": "Mental health atlas 2024",
+    "publisher": "World Health Organization",
+    "date": "2025-09-02",
+    "url": "https://www.who.int/publications/i/item/9789240114487",
+    "note": "Table 19, p. 43. Medians for specialist staff treating adults use 132 responding countries, including 18 low-income and 41 high-income countries. Ministries supplied data from July 2024 to March 2025. Some private-sector workers may be missing."
+  },
+  {
+    "id": "h-rwanda",
+    "title": "Effective prevention of intimate partner violence through couples training: a randomised controlled trial of Indashyikirwa in Rwanda",
+    "publisher": "BMJ Global Health",
+    "date": "2020-12-22",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7757483/",
+    "note": "Dunkle and colleagues, Tables 1 and 4. The trial randomised 28 sectors and recruited couples aged 18–49 linked to savings groups. The primary outcome required repeated acts or more than one type of act. Baseline rates differed. The adjusted relative risk at 24 months was 0.44 with a 95% confidence interval of 0.34–0.59."
+  },
+  {
+    "id": "h-therapy",
+    "title": "Psychological therapies for women who experience intimate partner violence",
+    "publisher": "Cochrane Database of Systematic Reviews",
+    "date": "2020-07-01",
+    "url": "https://www.cochrane.org/evidence/CD013017_psychological-therapies-women-who-experience-intimate-partner-violence",
+    "note": "Hameed and colleagues, main results. Searches ran through October 2019. Women aged 16 and older reported partner violence. Four trials with 600 women informed the medium-term depression score analysis. Two trials with 547 women assessed further exposure to abuse."
+  },
+  {
+    "id": "h-listen",
+    "title": "Health workers: Listening when women need it most",
+    "publisher": "World Health Organization",
+    "date": "2016-11-25",
+    "url": "https://www.who.int/news-room/commentaries/detail/health-workers-listening-when-women-need-it-most",
+    "note": "WHO describes its LIVES framework for first-line support, including the need for privacy and confidentiality. This is practice guidance."
+  },
+  {
+    "id": "h-justice",
+    "title": "Technology-facilitated Gender-based Violence: Making All Spaces Safe",
+    "publisher": "United Nations Population Fund",
+    "date": "2021-12",
+    "url": "https://www.unfpa.org/publications/technology-facilitated-gender-based-violence-making-all-spaces-safe",
+    "note": "See the recommendations for justice agencies and technology companies on printed pages 45 and 50. UNFPA gives the publication month only. These are policy recommendations without a measured effect size."
+  },
+  {
+    "id": "dk-eu",
+    "title": "EU Gender-based Violence Survey – Key results",
+    "publisher": "Eurostat, FRA and EIGE",
+    "date": "2024-11-25",
+    "url": "https://fra.europa.eu/en/publication/2024/eu-gender-violence-survey-key-results",
+    "note": "Table 2, p. 21, Denmark row, covers women who have ever had an intimate partner. Table 6, p. 43, gives the full Danish sample of 12,740 women who completed the online survey."
+  },
+  {
+    "id": "dk-method",
+    "title": "Gender based violence against women (gbv)",
+    "publisher": "Eurostat",
+    "date": "2026-02-23",
+    "url": "https://ec.europa.eu/eurostat/cache/metadata/en/gbv_sims.htm",
+    "note": "Metadata update. See sections 3.4–3.8 for service definitions, ages, fieldwork and the Danish questionnaire error. Some follow-up questions about repeated violence were skipped, so Eurostat withheld several indicators, including frequency."
+  },
+  {
+    "id": "dk-profile",
+    "title": "Country profile for Denmark",
+    "publisher": "European Institute for Gender Equality",
+    "date": "2025-04-16",
+    "url": "https://eige.europa.eu/gender-based-violence/countries/denmark",
+    "note": "Page update. See the discussion below Figure 6. Rounded estimates cross-checked against Eurostat tables gbv_awr_serv and gbv_awr_leg, Denmark, 2021 wave, for respondents classified as having experienced violence."
+  },
+  {
+    "id": "sg-trends",
+    "title": "Domestic Violence Trends Report 2025",
+    "publisher": "Singapore Ministry of Social and Family Development",
+    "date": "2025-12-09",
+    "url": "https://www.msf.gov.sg/research-data/research-reports-data/help-those-in-need/article/domestic-violence-trends-report-2025",
+    "note": "See the report’s definition of spousal abuse cases and section E1, chart 14, p. 15. These are new cases handled by Family Service Centres and Protection Specialist Centres. Counts combine sexes."
+  },
+  {
+    "id": "sg-orders",
+    "title": "More Domestic Violence Cases in 2024; MSF Calls for Greater Vigilance During Year-end Period",
+    "publisher": "Singapore Ministry of Social and Family Development",
+    "date": "2025-12-09",
+    "url": "https://www.msf.gov.sg/media-room/article/more-domestic-violence-cases-in-2024--msf-calls-for-greater-vigilance-during-year-end-period",
+    "note": "The ministry’s release confirms chart 14. See the section on strengthening protection and support for the January 2025 changes to the Women’s Charter and the emergency team’s powers."
+  },
+  {
+    "id": "in-nfhs",
+    "title": "National Family Health Survey (NFHS-5), 2019–21, India, Volume I",
+    "publisher": "International Institute for Population Sciences and ICF",
+    "date": "2022-03",
+    "url": "https://dhsprogram.com/pubs/pdf/FR375/FR375.pdf",
+    "note": "Report dated March 2022. See section 14.7 and table 14.13 for mobility by residence, chapter 15’s introduction for privacy and sample selection, and tables 15.9 and 15.13 for the lifetime spousal violence measure."
+  },
+  {
+    "id": "af-alert",
+    "title": "Four years of Taliban rule – Afghan women resist as restrictions tighten",
+    "publisher": "UN Women",
+    "date": "2025-08",
+    "url": "https://knowledge.unwomen.org/sites/default/files/2025-08/afghanistan-gender-alert-2025-08-en.pdf",
+    "note": "August 2025 Gender Alert, pp. 2 and 4, footnote 8 and Annex I. The door-to-door survey included 1,074 women nationwide. The report does not specify the rural female subsample size or release the underlying responses."
+  },
+  {
+    "id": "af-care",
+    "title": "UNFPA Afghanistan 2024 Annual Report – Resilience in the face of challenges",
+    "publisher": "United Nations Population Fund Afghanistan",
+    "date": "2025-05-12",
+    "url": "https://afghanistan.unfpa.org/en/publications/unfpa-afghanistan-2024-annual-report-resilience-face-challenges",
+    "note": "Section 2, pp. 8–9, describes hospital counselling centres, community services and outreach teams. UNFPA reports programme activity for 2024. Service locations do not establish individual access or outcomes."
+  }
+]
